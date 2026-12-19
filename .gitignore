@@ -7,3 +7,4 @@ scripts/asu_config.sh
 results/profiles/**/*.sqlite
 results/raw/correctness_errors_local*.csv
 .pydeps/
+.DS_Store

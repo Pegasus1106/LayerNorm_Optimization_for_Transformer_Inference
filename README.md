@@ -2,7 +2,7 @@
 
 A FP32 LayerNorm forward operator in CUDA C++ with five kernel variants, a PyTorch
 extension, an FP64 reference, a correctness and sanitizer suite, two benchmark modes, and
-profiling scripts. The project plan is in `NVIDIA_JR2014130_CUDA_Project_Plan.md`.
+profiling scripts.
 
 **Status.** Built and measured on an ASU Sol A100-SXM4-80GB (jobs 4614560, 4614622, 4614683,
 4615316). 1120 GPU tests pass, compute-sanitizer reports no errors, and the benchmarks were
