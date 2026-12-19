@@ -11,7 +11,8 @@
 # stage does not stop later ones, and is never reported as passed.
 set -uo pipefail
 
-REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+# Under sbatch the script runs from a spooled copy, so submit() passes LN_REPO.
+REPO="${LN_REPO:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}"
 cd "$REPO"
 CONFIG="$REPO/scripts/asu_config.sh"
 ALL_STAGES=(env build test sanitize bench_kernel bench_operator profile summarize)
@@ -28,6 +29,7 @@ load_config() {
 submit() {
   load_config
   local args=(--job-name=ln_bench --output="$REPO/results/raw/slurm_%j.out"
+              --chdir="$REPO" --export="ALL,LN_REPO=$REPO"
               --time="$LN_SBATCH_TIME" --cpus-per-task="$LN_SBATCH_CPUS" --mem="$LN_SBATCH_MEM")
   [[ -n "$LN_SBATCH_ACCOUNT" ]] && args+=(-A "$LN_SBATCH_ACCOUNT")
   [[ -n "$LN_SBATCH_PARTITION" ]] && args+=(-p "$LN_SBATCH_PARTITION")
