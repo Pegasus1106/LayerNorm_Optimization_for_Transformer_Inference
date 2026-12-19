@@ -1,0 +1,8 @@
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+scripts/asu_config.sh
+# nsys stats intermediate database (the .nsys-rep and CSV exports are kept)
+results/profiles/**/*.sqlite
+results/raw/correctness_errors_local*.csv
