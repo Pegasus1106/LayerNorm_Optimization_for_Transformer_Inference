@@ -1,0 +1,2 @@
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+100.0,3433347,110,31212.2,31248.0,25312,32032,633.9,"ln::ln_v2_block_warp(const float *, const float *, const float *, float *, int, float)"

@@ -1,0 +1,3 @@
+device: NVIDIA A100-SXM4-80GB  cc 8.0  SMs 108  mem 79.3 GiB  L2 40.0 MiB
+runtime 12080  driver-supported CUDA 13040
+kernel: no error, mismatches: 0

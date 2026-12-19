@@ -4,12 +4,10 @@ A FP32 LayerNorm forward operator in CUDA C++ with five kernel variants, a PyTor
 extension, an FP64 reference, a correctness and sanitizer suite, two benchmark modes, and
 profiling scripts. The project plan is in `NVIDIA_JR2014130_CUDA_Project_Plan.md`.
 
-**Status.** All code, tests, benchmark harnesses and job scripts are written. The C++/CUDA
-sources pass clang syntax checks for both host and sm_80 device compilation, the bindings
-compile against PyTorch 2.16 headers, and the CPU reference tests pass. **Nothing has been
-compiled with nvcc or run on a GPU yet.** No timing or GPU error numbers exist in this
-repository until `scripts/run_gpu_job.sh` has been run on the A100 allocation. See
-"Running on the A100" below.
+**Status.** Built and measured on an ASU Sol A100-SXM4-80GB (jobs 4614560, 4614622, 4614683,
+4615316). 1120 GPU tests pass, compute-sanitizer reports no errors, and the benchmarks were
+repeated on two nodes. Nsight Compute counters were unavailable on the node (see Limitations).
+Interpretation: `docs/analysis.md`. Generated tables: `results/summary/summary.md`.
 
 ## Numerical contract
 
@@ -132,22 +130,34 @@ Reported statistic: median and IQR over batches of batch-average µs per call. E
 activation bandwidth = 8·R·H bytes / time. This is a declared logical-byte count, not measured
 HBM traffic, and it can exceed the HBM peak when data stays in L2.
 
-## Environment record (fill from `results/raw/env_<job>.txt`)
+## Environment record
 
 | item | value |
 |---|---|
-| GPU model / memory / MIG | |
-| driver / CUDA toolkit (nvcc) / PyTorch / PyTorch CUDA | |
-| host compiler | |
-| Slurm job ID(s) and resource request | |
-| GPU shared with other jobs? | |
-| profiler counter access | |
+| GPU | NVIDIA A100-SXM4-80GB, cc 8.0, 108 SMs, 40 MiB L2, MIG disabled |
+| driver / CUDA | driver 615.71.09 (supports CUDA 13.4); toolkit module cuda-12.8.1-gcc-12.1.0 (runtime 12080) |
+| PyTorch | 2.11.0+cu128 (conda env `gpulab`), Python 3.12 |
+| host compiler | GCC 12.5.0 (`module load gcc/12.5.0`; system GCC 8.5 is too old for PyTorch headers) |
+| Slurm request | `-A class_cse543spring2026 -p public -q class -G a100:1 -c 8 --mem=32G` (`scripts/asu_config.sh`) |
+| jobs | 4614560 env, 4614622 build + tests, 4614683 sanitize/bench/profile (sg004), 4615316 repeat bench (sg038) |
+| GPU sharing | 1 GPU on a shared node; no other process on the GPU at job start; clocks not locked (SM 1410 MHz) |
+| profiler access | Nsight Systems works; Nsight Compute fails with "driver resource unavailable" (DCGM likely active) |
 
 ## Results
 
-None yet. After the A100 runs, `results/summary/summary.md` contains the generated tables and
-plots, and `docs/analysis.md` contains the interpretation.
+From two benchmark jobs, FP32, eps 1e-5. "Faster" means non-overlapping IQRs in both jobs.
+
+* **Correctness:** max abs error 4.8e-6 vs PyTorch on ordinary inputs, and 5.7e-6 vs an FP64
+  oracle on large-offset and near-constant inputs, where PyTorch's own error reaches 1.45e-4.
+* **Kernel mode, vs the V1 baseline** (geometric mean over the 16 regular shapes, t256):
+  V2 1.18x, V3 1.57x, V4 1.60x with ordinary launches and reused buffers; V3 1.64x when
+  rotating buffers beyond L2. 4096x4096: 150.9 → 84.2 µs, 1.60 TB/s effective.
+* **Operator mode, vs `torch.nn.functional.layer_norm`:** the best custom variant is faster
+  on all 20 shapes in both cache modes, by 1.04x ([8,128,4096], reuse) to 2.39x (4096x256,
+  reuse). V1 alone is slower than PyTorch on 10 of the 20 shapes.
+* **Regression found:** V4's warp-per-row path is slower than V3 when R <= 32 (for example
+  1x1024: 4.23 vs 3.60 µs). Its dispatch rule should also depend on R.
 
 ## Limitations
 
-FP32 forward only. The other limitations are listed in `docs/analysis.md` Section 8.
+FP32 forward only. Nsight Compute counters were not available, so bottleneck statements rest on timing scaling and Nsight Systems durations. V0 misses the tolerance at 1024x4096. Full list: `docs/analysis.md` Section 8.

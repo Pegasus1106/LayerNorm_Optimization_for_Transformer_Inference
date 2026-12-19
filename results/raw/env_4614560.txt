@@ -1,0 +1,93 @@
+$ nvidia-smi
+Fri Dec 18 23:21:38 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 615.71.09              KMD Version: 615.71.09     CUDA UMD Version: 13.4     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   00000000:01:00.0 Off |                    0 |
+| N/A   56C    P0            132W /  500W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+$ nvidia-smi --query-gpu=name,memory.total,driver_version,compute_cap,mig.mode.current,clocks.sm,clocks.max.sm,clocks.mem,power.draw,power.limit,temperature.gpu,utilization.gpu --format=csv
+name, memory.total [MiB], driver_version, compute_cap, mig.mode.current, clocks.current.sm [MHz], clocks.max.sm [MHz], clocks.current.memory [MHz], power.draw [W], power.limit [W], temperature.gpu, utilization.gpu [%]
+NVIDIA A100-SXM4-80GB, 81920 MiB, 615.71.09, 8.0, Disabled, 1410 MHz, 1410 MHz, 1593 MHz, 132.49 W, 500.00 W, 56, 0 %
+
+$ nvidia-smi -L
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-fbc8904f-bc6a-8728-75b5-22572fc0342a)
+
+$ nvidia-smi --query-compute-apps=pid,process_name,used_memory --format=csv
+pid, process_name, used_gpu_memory [MiB]
+
+$ nvcc --version
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+
+$ c++ --version
+c++ (GCC) 8.5.0 20210514 (Red Hat 8.5.0-29)
+Copyright (C) 2018 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+$ nsys --version
+NVIDIA Nsight Systems version 2024.6.2.225-246235244400v0
+
+$ ncu --version
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2025 NVIDIA Corporation
+Version 2025.1.1.0 (build 35528883) (public-release)
+
+$ compute-sanitizer --version
+NVIDIA (R) Compute Sanitizer
+Copyright (c) 2020-2025 NVIDIA Corporation
+Version 2025.1.0.0 (build 35583870) (public-release)
+
+$ /home/tuttare/.conda/envs/gpulab/bin/python -m pip show torch
+Name: torch
+Version: 2.11.0+cu128
+Summary: Tensors and Dynamic neural networks in Python with strong GPU acceleration
+Home-page: https://pytorch.org
+Author: 
+Author-email: PyTorch Team <packages@pytorch.org>
+License: BSD-3-Clause
+Location: /home/tuttare/.conda/envs/gpulab/lib/python3.12/site-packages
+Requires: cuda-bindings, cuda-toolkit, filelock, fsspec, jinja2, networkx, nvidia-cudnn-cu12, nvidia-cusparselt-cu12, nvidia-nccl-cu12, nvidia-nvshmem-cu12, setuptools, sympy, triton, typing-extensions
+Required-by: torchvision
+
+SLURM_JOB_ID=4614560
+SLURM_JOB_PARTITION=public
+SLURM_JOB_ACCOUNT=class_cse543spring2026
+SLURM_JOB_QOS=class
+SLURM_JOB_GPUS=0
+SLURM_GPUS_ON_NODE=1
+SLURM_JOB_NODELIST=sg038
+SLURM_CPUS_ON_NODE=8
+SLURM_MEM_PER_NODE=32768
+CUDA_VISIBLE_DEVICES=0
+SLURM_TRES_PER_JOB=
+
+LOADEDMODULES=mamba/latest:cuda-12.8.1-gcc-12.1.0
+CUDA_HOME=/packages/apps/spack/21/opt/spack/linux-rocky8-zen3/gcc-12.1.0/cuda-12.8.1-mapuu65qpk7wcvtfo5xu2nhhu6n7pyfp
+CUDA_PATH=
+
+PyTorch: 2.11.0+cu128
+PyTorch CUDA build: 12.8
+CUDA available: True
+Device: NVIDIA A100-SXM4-80GB
+Compute capability: (8, 0)
+Properties: _CudaDeviceProperties(name='NVIDIA A100-SXM4-80GB', major=8, minor=0, total_memory=81182MB, multi_processor_count=108, uuid=fbc8904f-bc6a-8728-75b5-22572fc0342a, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=40MB)
+GPU matmul check: ok

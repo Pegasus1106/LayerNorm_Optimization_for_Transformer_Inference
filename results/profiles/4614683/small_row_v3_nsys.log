@@ -1,0 +1,6 @@
+profiling v3:block_regs:vec4:items4:t256 rows=1 hidden=4096 warmup=100 steps=10
+Collecting data...
+Generating '/tmp/nsys-report-0498.qdstrm'
+[1/1] [0%                          ] small_row_v3_systems.nsys-rep[1/1] [0%                          ] small_row_v3_systems.nsys-rep[1/1] [======33%                   ] small_row_v3_systems.nsys-rep[1/1] [==============63%           ] small_row_v3_systems.nsys-rep[1/1] [===================79%      ] small_row_v3_systems.nsys-rep[1/1] [=======================95%  ] small_row_v3_systems.nsys-rep[1/1] [=======================96%  ] small_row_v3_systems.nsys-rep[1/1] [========================97% ] small_row_v3_systems.nsys-rep[1/1] [========================98% ] small_row_v3_systems.nsys-rep[1/1] [========================100%] small_row_v3_systems.nsys-rep[1/1] [========================100%] small_row_v3_systems.nsys-rep
+Generated:
+    /home/tuttare/LayerNorm_Optimization/results/profiles/4614683/small_row_v3_systems.nsys-rep

@@ -1,0 +1,115 @@
+== csrc/layernorm_v0.cu
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN2ln20ln_v0_thread_per_rowEPKfS1_S1_Pfllf' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln20ln_v0_thread_per_rowEPKfS1_S1_Pfllf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 31 registers, used 0 barriers, 404 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compile time = 13.993 ms
+== csrc/layernorm_v1.cu
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN2ln16ln_v1_block_smemEPKfS1_S1_Pfif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln16ln_v1_block_smemEPKfS1_S1_Pfif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 23 registers, used 1 barriers, 392 bytes cmem[0]
+ptxas info    : Compile time = 9.331 ms
+== csrc/layernorm_v2.cu
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN2ln16ln_v2_block_warpEPKfS1_S1_Pfif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln16ln_v2_block_warpEPKfS1_S1_Pfif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers, used 1 barriers, 132 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 14.020 ms
+== csrc/layernorm_v3.cu
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN2ln16ln_v3_block_regsILi16ELb0EEEvPKfS2_S2_Pfif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln16ln_v3_block_regsILi16ELb0EEEvPKfS2_S2_Pfif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 132 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 27.227 ms
+ptxas info    : Compiling entry function '_ZN2ln16ln_v3_block_regsILi8ELb0EEEvPKfS2_S2_Pfif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln16ln_v3_block_regsILi8ELb0EEEvPKfS2_S2_Pfif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 1 barriers, 132 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 17.568 ms
+ptxas info    : Compiling entry function '_ZN2ln16ln_v3_block_regsILi4ELb0EEEvPKfS2_S2_Pfif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln16ln_v3_block_regsILi4ELb0EEEvPKfS2_S2_Pfif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 1 barriers, 132 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 13.759 ms
+ptxas info    : Compiling entry function '_ZN2ln16ln_v3_block_regsILi2ELb0EEEvPKfS2_S2_Pfif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln16ln_v3_block_regsILi2ELb0EEEvPKfS2_S2_Pfif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 1 barriers, 132 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 11.989 ms
+ptxas info    : Compiling entry function '_ZN2ln16ln_v3_block_regsILi1ELb0EEEvPKfS2_S2_Pfif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln16ln_v3_block_regsILi1ELb0EEEvPKfS2_S2_Pfif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 21 registers, used 1 barriers, 132 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 11.035 ms
+ptxas info    : Compiling entry function '_ZN2ln16ln_v3_block_regsILi8ELb1EEEvPKfS2_S2_Pfif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln16ln_v3_block_regsILi8ELb1EEEvPKfS2_S2_Pfif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 53 registers, used 1 barriers, 132 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 25.732 ms
+ptxas info    : Compiling entry function '_ZN2ln16ln_v3_block_regsILi4ELb1EEEvPKfS2_S2_Pfif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln16ln_v3_block_regsILi4ELb1EEEvPKfS2_S2_Pfif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 43 registers, used 1 barriers, 132 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 18.542 ms
+ptxas info    : Compiling entry function '_ZN2ln16ln_v3_block_regsILi2ELb1EEEvPKfS2_S2_Pfif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln16ln_v3_block_regsILi2ELb1EEEvPKfS2_S2_Pfif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 31 registers, used 1 barriers, 132 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 13.525 ms
+ptxas info    : Compiling entry function '_ZN2ln16ln_v3_block_regsILi1ELb1EEEvPKfS2_S2_Pfif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln16ln_v3_block_regsILi1ELb1EEEvPKfS2_S2_Pfif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 26 registers, used 1 barriers, 132 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 11.847 ms
+== csrc/layernorm_v4.cu
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN2ln18ln_v4_warp_per_rowILi16ELb0EEEvPKfS2_S2_Pflif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln18ln_v4_warp_per_rowILi16ELb0EEEvPKfS2_S2_Pflif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 50 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 17.098 ms
+ptxas info    : Compiling entry function '_ZN2ln18ln_v4_warp_per_rowILi8ELb0EEEvPKfS2_S2_Pflif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln18ln_v4_warp_per_rowILi8ELb0EEEvPKfS2_S2_Pflif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 34 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 11.067 ms
+ptxas info    : Compiling entry function '_ZN2ln18ln_v4_warp_per_rowILi4ELb0EEEvPKfS2_S2_Pflif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln18ln_v4_warp_per_rowILi4ELb0EEEvPKfS2_S2_Pflif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 25 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 8.901 ms
+ptxas info    : Compiling entry function '_ZN2ln18ln_v4_warp_per_rowILi2ELb0EEEvPKfS2_S2_Pflif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln18ln_v4_warp_per_rowILi2ELb0EEEvPKfS2_S2_Pflif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 21 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 7.807 ms
+ptxas info    : Compiling entry function '_ZN2ln18ln_v4_warp_per_rowILi1ELb0EEEvPKfS2_S2_Pflif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln18ln_v4_warp_per_rowILi1ELb0EEEvPKfS2_S2_Pflif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 7.236 ms
+ptxas info    : Compiling entry function '_ZN2ln18ln_v4_warp_per_rowILi8ELb1EEEvPKfS2_S2_Pflif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln18ln_v4_warp_per_rowILi8ELb1EEEvPKfS2_S2_Pflif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 66 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 18.962 ms
+ptxas info    : Compiling entry function '_ZN2ln18ln_v4_warp_per_rowILi4ELb1EEEvPKfS2_S2_Pflif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln18ln_v4_warp_per_rowILi4ELb1EEEvPKfS2_S2_Pflif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 12.016 ms
+ptxas info    : Compiling entry function '_ZN2ln18ln_v4_warp_per_rowILi2ELb1EEEvPKfS2_S2_Pflif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln18ln_v4_warp_per_rowILi2ELb1EEEvPKfS2_S2_Pflif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 9.394 ms
+ptxas info    : Compiling entry function '_ZN2ln18ln_v4_warp_per_rowILi1ELb1EEEvPKfS2_S2_Pflif' for 'sm_80'
+ptxas info    : Function properties for _ZN2ln18ln_v4_warp_per_rowILi1ELb1EEEvPKfS2_S2_Pflif
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 26 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 8.188 ms

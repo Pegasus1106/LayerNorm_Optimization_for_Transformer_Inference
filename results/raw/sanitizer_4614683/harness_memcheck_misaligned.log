@@ -1,0 +1,393 @@
+========= COMPUTE-SANITIZER
+ok     v0:thread_per_row:t128 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v0:thread_per_row:t256 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v0:thread_per_row:t512 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v1:block_smem:t128 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v1:block_smem:t256 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v1:block_smem:t512 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v2:block_warp:t128 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v2:block_warp:t256 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v2:block_warp:t512 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v3:block_regs:scalar:items1:t128 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v3:block_regs:scalar:items1:t256 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v3:block_regs:scalar:items1:t512 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v4:warp_per_row:scalar:items1:t128 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v4:warp_per_row:scalar:items1:t256 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+ok     v4:warp_per_row:scalar:items1:t512 R=17 H=1 max_abs=0.000e+00 rms=0.000e+00 fails=0
+commit,job_id,gpu_config,torch_version,cuda_version,driver_version,shape_R,shape_H,dtype,eps,variant,block_threads,kernel_config,timing_mode,cache_mode,n_buffers,working_set_bytes,seed,batch_id,round_position,iterations,total_ms,avg_us,max_abs_error,rms_error,fail_count,passed
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v0,128,v0:thread_per_row:t128,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v0,256,v0:thread_per_row:t256,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v0,512,v0:thread_per_row:t512,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v1,128,v1:block_smem:t128,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v1,256,v1:block_smem:t256,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v1,512,v1:block_smem:t512,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v2,128,v2:block_warp:t128,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v2,256,v2:block_warp:t256,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v2,512,v2:block_warp:t512,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v3,128,v3:block_regs:scalar:items1:t128,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v3,256,v3:block_regs:scalar:items1:t256,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v3,512,v3:block_regs:scalar:items1:t512,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v4,128,v4:warp_per_row:scalar:items1:t128,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v4,256,v4:warp_per_row:scalar:items1:t256,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,1,float32,9.99999975e-06,v4,512,v4:warp_per_row:scalar:items1:t512,check,reuse,1,144,1234,-1,-1,0,,,0,0,0,true
+ok     v0:thread_per_row:t128 R=17 H=7 max_abs=2.831e-07 rms=8.798e-08 fails=0
+ok     v0:thread_per_row:t256 R=17 H=7 max_abs=2.831e-07 rms=8.798e-08 fails=0
+ok     v0:thread_per_row:t512 R=17 H=7 max_abs=2.831e-07 rms=8.798e-08 fails=0
+ok     v1:block_smem:t128 R=17 H=7 max_abs=2.831e-07 rms=8.523e-08 fails=0
+ok     v1:block_smem:t256 R=17 H=7 max_abs=2.831e-07 rms=8.523e-08 fails=0
+ok     v1:block_smem:t512 R=17 H=7 max_abs=2.831e-07 rms=8.523e-08 fails=0
+ok     v2:block_warp:t128 R=17 H=7 max_abs=2.831e-07 rms=8.523e-08 fails=0
+ok     v2:block_warp:t256 R=17 H=7 max_abs=2.831e-07 rms=8.523e-08 fails=0
+ok     v2:block_warp:t512 R=17 H=7 max_abs=2.831e-07 rms=8.523e-08 fails=0
+ok     v3:block_regs:scalar:items1:t128 R=17 H=7 max_abs=2.831e-07 rms=8.523e-08 fails=0
+ok     v3:block_regs:scalar:items1:t256 R=17 H=7 max_abs=2.831e-07 rms=8.523e-08 fails=0
+ok     v3:block_regs:scalar:items1:t512 R=17 H=7 max_abs=2.831e-07 rms=8.523e-08 fails=0
+ok     v4:warp_per_row:scalar:items1:t128 R=17 H=7 max_abs=2.831e-07 rms=8.523e-08 fails=0
+ok     v4:warp_per_row:scalar:items1:t256 R=17 H=7 max_abs=2.831e-07 rms=8.523e-08 fails=0
+ok     v4:warp_per_row:scalar:items1:t512 R=17 H=7 max_abs=2.831e-07 rms=8.523e-08 fails=0
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v0,128,v0:thread_per_row:t128,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.79804992e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v0,256,v0:thread_per_row:t256,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.79804992e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v0,512,v0:thread_per_row:t512,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.79804992e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v1,128,v1:block_smem:t128,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.5231695e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v1,256,v1:block_smem:t256,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.5231695e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v1,512,v1:block_smem:t512,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.5231695e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v2,128,v2:block_warp:t128,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.5231695e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v2,256,v2:block_warp:t256,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.5231695e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v2,512,v2:block_warp:t512,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.5231695e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v3,128,v3:block_regs:scalar:items1:t128,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.5231695e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v3,256,v3:block_regs:scalar:items1:t256,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.5231695e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v3,512,v3:block_regs:scalar:items1:t512,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.5231695e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v4,128,v4:warp_per_row:scalar:items1:t128,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.5231695e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v4,256,v4:warp_per_row:scalar:items1:t256,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.5231695e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,7,float32,9.99999975e-06,v4,512,v4:warp_per_row:scalar:items1:t512,check,reuse,1,1008,1234,-1,-1,0,,,2.83053808e-07,8.5231695e-08,0,true
+ok     v0:thread_per_row:t128 R=17 H=31 max_abs=3.519e-07 rms=1.028e-07 fails=0
+ok     v0:thread_per_row:t256 R=17 H=31 max_abs=3.519e-07 rms=1.028e-07 fails=0
+ok     v0:thread_per_row:t512 R=17 H=31 max_abs=3.519e-07 rms=1.028e-07 fails=0
+ok     v1:block_smem:t128 R=17 H=31 max_abs=3.265e-07 rms=9.080e-08 fails=0
+ok     v1:block_smem:t256 R=17 H=31 max_abs=3.265e-07 rms=9.080e-08 fails=0
+ok     v1:block_smem:t512 R=17 H=31 max_abs=3.265e-07 rms=9.080e-08 fails=0
+ok     v2:block_warp:t128 R=17 H=31 max_abs=3.265e-07 rms=9.080e-08 fails=0
+ok     v2:block_warp:t256 R=17 H=31 max_abs=3.265e-07 rms=9.080e-08 fails=0
+ok     v2:block_warp:t512 R=17 H=31 max_abs=3.265e-07 rms=9.080e-08 fails=0
+ok     v3:block_regs:scalar:items1:t128 R=17 H=31 max_abs=3.265e-07 rms=9.080e-08 fails=0
+ok     v3:block_regs:scalar:items1:t256 R=17 H=31 max_abs=3.265e-07 rms=9.080e-08 fails=0
+ok     v3:block_regs:scalar:items1:t512 R=17 H=31 max_abs=3.265e-07 rms=9.080e-08 fails=0
+ok     v4:warp_per_row:scalar:items1:t128 R=17 H=31 max_abs=3.265e-07 rms=9.080e-08 fails=0
+ok     v4:warp_per_row:scalar:items1:t256 R=17 H=31 max_abs=3.265e-07 rms=9.080e-08 fails=0
+ok     v4:warp_per_row:scalar:items1:t512 R=17 H=31 max_abs=3.265e-07 rms=9.080e-08 fails=0
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v0,128,v0:thread_per_row:t128,check,reuse,1,4464,1234,-1,-1,0,,,3.51926585e-07,1.02785519e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v0,256,v0:thread_per_row:t256,check,reuse,1,4464,1234,-1,-1,0,,,3.51926585e-07,1.02785519e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v0,512,v0:thread_per_row:t512,check,reuse,1,4464,1234,-1,-1,0,,,3.51926585e-07,1.02785519e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v1,128,v1:block_smem:t128,check,reuse,1,4464,1234,-1,-1,0,,,3.26481965e-07,9.07999535e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v1,256,v1:block_smem:t256,check,reuse,1,4464,1234,-1,-1,0,,,3.26481965e-07,9.07999535e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v1,512,v1:block_smem:t512,check,reuse,1,4464,1234,-1,-1,0,,,3.26481965e-07,9.07999535e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v2,128,v2:block_warp:t128,check,reuse,1,4464,1234,-1,-1,0,,,3.26481965e-07,9.07999535e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v2,256,v2:block_warp:t256,check,reuse,1,4464,1234,-1,-1,0,,,3.26481965e-07,9.07999535e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v2,512,v2:block_warp:t512,check,reuse,1,4464,1234,-1,-1,0,,,3.26481965e-07,9.07999535e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v3,128,v3:block_regs:scalar:items1:t128,check,reuse,1,4464,1234,-1,-1,0,,,3.26481965e-07,9.07999535e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v3,256,v3:block_regs:scalar:items1:t256,check,reuse,1,4464,1234,-1,-1,0,,,3.26481965e-07,9.07999535e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v3,512,v3:block_regs:scalar:items1:t512,check,reuse,1,4464,1234,-1,-1,0,,,3.26481965e-07,9.07999535e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v4,128,v4:warp_per_row:scalar:items1:t128,check,reuse,1,4464,1234,-1,-1,0,,,3.26481965e-07,9.07999535e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v4,256,v4:warp_per_row:scalar:items1:t256,check,reuse,1,4464,1234,-1,-1,0,,,3.26481965e-07,9.07999535e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,31,float32,9.99999975e-06,v4,512,v4:warp_per_row:scalar:items1:t512,check,reuse,1,4464,1234,-1,-1,0,,,3.26481965e-07,9.07999535e-08,0,true
+ok     v0:thread_per_row:t128 R=17 H=32 max_abs=4.249e-07 rms=1.281e-07 fails=0
+ok     v0:thread_per_row:t256 R=17 H=32 max_abs=4.249e-07 rms=1.281e-07 fails=0
+ok     v0:thread_per_row:t512 R=17 H=32 max_abs=4.249e-07 rms=1.281e-07 fails=0
+ok     v1:block_smem:t128 R=17 H=32 max_abs=3.738e-07 rms=9.414e-08 fails=0
+ok     v1:block_smem:t256 R=17 H=32 max_abs=3.738e-07 rms=9.414e-08 fails=0
+ok     v1:block_smem:t512 R=17 H=32 max_abs=3.738e-07 rms=9.414e-08 fails=0
+ok     v2:block_warp:t128 R=17 H=32 max_abs=3.738e-07 rms=9.414e-08 fails=0
+ok     v2:block_warp:t256 R=17 H=32 max_abs=3.738e-07 rms=9.414e-08 fails=0
+ok     v2:block_warp:t512 R=17 H=32 max_abs=3.738e-07 rms=9.414e-08 fails=0
+ok     v3:block_regs:scalar:items1:t128 R=17 H=32 max_abs=3.738e-07 rms=9.414e-08 fails=0
+ok     v3:block_regs:scalar:items1:t256 R=17 H=32 max_abs=3.738e-07 rms=9.414e-08 fails=0
+ok     v3:block_regs:scalar:items1:t512 R=17 H=32 max_abs=3.738e-07 rms=9.414e-08 fails=0
+ok     v4:warp_per_row:scalar:items1:t128 R=17 H=32 max_abs=3.738e-07 rms=9.414e-08 fails=0
+ok     v4:warp_per_row:scalar:items1:t256 R=17 H=32 max_abs=3.738e-07 rms=9.414e-08 fails=0
+ok     v4:warp_per_row:scalar:items1:t512 R=17 H=32 max_abs=3.738e-07 rms=9.414e-08 fails=0
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v0,128,v0:thread_per_row:t128,check,reuse,1,4608,1234,-1,-1,0,,,4.24875032e-07,1.28124675e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v0,256,v0:thread_per_row:t256,check,reuse,1,4608,1234,-1,-1,0,,,4.24875032e-07,1.28124675e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v0,512,v0:thread_per_row:t512,check,reuse,1,4608,1234,-1,-1,0,,,4.24875032e-07,1.28124675e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v1,128,v1:block_smem:t128,check,reuse,1,4608,1234,-1,-1,0,,,3.73825521e-07,9.41407377e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v1,256,v1:block_smem:t256,check,reuse,1,4608,1234,-1,-1,0,,,3.73825521e-07,9.41407377e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v1,512,v1:block_smem:t512,check,reuse,1,4608,1234,-1,-1,0,,,3.73825521e-07,9.41407377e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v2,128,v2:block_warp:t128,check,reuse,1,4608,1234,-1,-1,0,,,3.73825521e-07,9.41407377e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v2,256,v2:block_warp:t256,check,reuse,1,4608,1234,-1,-1,0,,,3.73825521e-07,9.41407377e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v2,512,v2:block_warp:t512,check,reuse,1,4608,1234,-1,-1,0,,,3.73825521e-07,9.41407377e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v3,128,v3:block_regs:scalar:items1:t128,check,reuse,1,4608,1234,-1,-1,0,,,3.73825521e-07,9.41407377e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v3,256,v3:block_regs:scalar:items1:t256,check,reuse,1,4608,1234,-1,-1,0,,,3.73825521e-07,9.41407377e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v3,512,v3:block_regs:scalar:items1:t512,check,reuse,1,4608,1234,-1,-1,0,,,3.73825521e-07,9.41407377e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v4,128,v4:warp_per_row:scalar:items1:t128,check,reuse,1,4608,1234,-1,-1,0,,,3.73825521e-07,9.41407377e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v4,256,v4:warp_per_row:scalar:items1:t256,check,reuse,1,4608,1234,-1,-1,0,,,3.73825521e-07,9.41407377e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,32,float32,9.99999975e-06,v4,512,v4:warp_per_row:scalar:items1:t512,check,reuse,1,4608,1234,-1,-1,0,,,3.73825521e-07,9.41407377e-08,0,true
+ok     v0:thread_per_row:t128 R=17 H=33 max_abs=9.355e-07 rms=2.040e-07 fails=0
+ok     v0:thread_per_row:t256 R=17 H=33 max_abs=9.355e-07 rms=2.040e-07 fails=0
+ok     v0:thread_per_row:t512 R=17 H=33 max_abs=9.355e-07 rms=2.040e-07 fails=0
+ok     v1:block_smem:t128 R=17 H=33 max_abs=3.859e-07 rms=8.223e-08 fails=0
+ok     v1:block_smem:t256 R=17 H=33 max_abs=3.859e-07 rms=8.223e-08 fails=0
+ok     v1:block_smem:t512 R=17 H=33 max_abs=3.859e-07 rms=8.223e-08 fails=0
+ok     v2:block_warp:t128 R=17 H=33 max_abs=4.919e-07 rms=9.991e-08 fails=0
+ok     v2:block_warp:t256 R=17 H=33 max_abs=4.919e-07 rms=9.991e-08 fails=0
+ok     v2:block_warp:t512 R=17 H=33 max_abs=4.919e-07 rms=9.991e-08 fails=0
+ok     v3:block_regs:scalar:items1:t128 R=17 H=33 max_abs=4.919e-07 rms=9.991e-08 fails=0
+ok     v3:block_regs:scalar:items1:t256 R=17 H=33 max_abs=4.919e-07 rms=9.991e-08 fails=0
+ok     v3:block_regs:scalar:items1:t512 R=17 H=33 max_abs=4.919e-07 rms=9.991e-08 fails=0
+ok     v4:warp_per_row:scalar:items2:t128 R=17 H=33 max_abs=3.859e-07 rms=8.223e-08 fails=0
+ok     v4:warp_per_row:scalar:items2:t256 R=17 H=33 max_abs=3.859e-07 rms=8.223e-08 fails=0
+ok     v4:warp_per_row:scalar:items2:t512 R=17 H=33 max_abs=3.859e-07 rms=8.223e-08 fails=0
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v0,128,v0:thread_per_row:t128,check,reuse,1,4752,1234,-1,-1,0,,,9.3554876e-07,2.03955265e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v0,256,v0:thread_per_row:t256,check,reuse,1,4752,1234,-1,-1,0,,,9.3554876e-07,2.03955265e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v0,512,v0:thread_per_row:t512,check,reuse,1,4752,1234,-1,-1,0,,,9.3554876e-07,2.03955265e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v1,128,v1:block_smem:t128,check,reuse,1,4752,1234,-1,-1,0,,,3.85909396e-07,8.22275918e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v1,256,v1:block_smem:t256,check,reuse,1,4752,1234,-1,-1,0,,,3.85909396e-07,8.22275918e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v1,512,v1:block_smem:t512,check,reuse,1,4752,1234,-1,-1,0,,,3.85909396e-07,8.22275918e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v2,128,v2:block_warp:t128,check,reuse,1,4752,1234,-1,-1,0,,,4.91897007e-07,9.9905315e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v2,256,v2:block_warp:t256,check,reuse,1,4752,1234,-1,-1,0,,,4.91897007e-07,9.9905315e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v2,512,v2:block_warp:t512,check,reuse,1,4752,1234,-1,-1,0,,,4.91897007e-07,9.9905315e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v3,128,v3:block_regs:scalar:items1:t128,check,reuse,1,4752,1234,-1,-1,0,,,4.91897007e-07,9.9905315e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v3,256,v3:block_regs:scalar:items1:t256,check,reuse,1,4752,1234,-1,-1,0,,,4.91897007e-07,9.9905315e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v3,512,v3:block_regs:scalar:items1:t512,check,reuse,1,4752,1234,-1,-1,0,,,4.91897007e-07,9.9905315e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v4,128,v4:warp_per_row:scalar:items2:t128,check,reuse,1,4752,1234,-1,-1,0,,,3.85909396e-07,8.22275918e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v4,256,v4:warp_per_row:scalar:items2:t256,check,reuse,1,4752,1234,-1,-1,0,,,3.85909396e-07,8.22275918e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,33,float32,9.99999975e-06,v4,512,v4:warp_per_row:scalar:items2:t512,check,reuse,1,4752,1234,-1,-1,0,,,3.85909396e-07,8.22275918e-08,0,true
+ok     v0:thread_per_row:t128 R=17 H=127 max_abs=6.727e-07 rms=2.017e-07 fails=0
+ok     v0:thread_per_row:t256 R=17 H=127 max_abs=6.727e-07 rms=2.017e-07 fails=0
+ok     v0:thread_per_row:t512 R=17 H=127 max_abs=6.727e-07 rms=2.017e-07 fails=0
+ok     v1:block_smem:t128 R=17 H=127 max_abs=5.061e-07 rms=9.336e-08 fails=0
+ok     v1:block_smem:t256 R=17 H=127 max_abs=5.061e-07 rms=9.336e-08 fails=0
+ok     v1:block_smem:t512 R=17 H=127 max_abs=5.061e-07 rms=9.336e-08 fails=0
+ok     v2:block_warp:t128 R=17 H=127 max_abs=5.061e-07 rms=9.492e-08 fails=0
+ok     v2:block_warp:t256 R=17 H=127 max_abs=5.061e-07 rms=9.492e-08 fails=0
+ok     v2:block_warp:t512 R=17 H=127 max_abs=5.061e-07 rms=9.492e-08 fails=0
+ok     v3:block_regs:scalar:items1:t128 R=17 H=127 max_abs=5.061e-07 rms=9.492e-08 fails=0
+ok     v3:block_regs:scalar:items1:t256 R=17 H=127 max_abs=5.061e-07 rms=9.492e-08 fails=0
+ok     v3:block_regs:scalar:items1:t512 R=17 H=127 max_abs=5.061e-07 rms=9.492e-08 fails=0
+ok     v4:warp_per_row:scalar:items4:t128 R=17 H=127 max_abs=5.061e-07 rms=9.174e-08 fails=0
+ok     v4:warp_per_row:scalar:items4:t256 R=17 H=127 max_abs=5.061e-07 rms=9.174e-08 fails=0
+ok     v4:warp_per_row:scalar:items4:t512 R=17 H=127 max_abs=5.061e-07 rms=9.174e-08 fails=0
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v0,128,v0:thread_per_row:t128,check,reuse,1,18288,1234,-1,-1,0,,,6.72722635e-07,2.016916e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v0,256,v0:thread_per_row:t256,check,reuse,1,18288,1234,-1,-1,0,,,6.72722635e-07,2.016916e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v0,512,v0:thread_per_row:t512,check,reuse,1,18288,1234,-1,-1,0,,,6.72722635e-07,2.016916e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v1,128,v1:block_smem:t128,check,reuse,1,18288,1234,-1,-1,0,,,5.06103432e-07,9.33567939e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v1,256,v1:block_smem:t256,check,reuse,1,18288,1234,-1,-1,0,,,5.06103432e-07,9.33567939e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v1,512,v1:block_smem:t512,check,reuse,1,18288,1234,-1,-1,0,,,5.06103432e-07,9.33567939e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v2,128,v2:block_warp:t128,check,reuse,1,18288,1234,-1,-1,0,,,5.06103432e-07,9.49209169e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v2,256,v2:block_warp:t256,check,reuse,1,18288,1234,-1,-1,0,,,5.06103432e-07,9.49209169e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v2,512,v2:block_warp:t512,check,reuse,1,18288,1234,-1,-1,0,,,5.06103432e-07,9.49209169e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v3,128,v3:block_regs:scalar:items1:t128,check,reuse,1,18288,1234,-1,-1,0,,,5.06103432e-07,9.49209169e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v3,256,v3:block_regs:scalar:items1:t256,check,reuse,1,18288,1234,-1,-1,0,,,5.06103432e-07,9.49209169e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v3,512,v3:block_regs:scalar:items1:t512,check,reuse,1,18288,1234,-1,-1,0,,,5.06103432e-07,9.49209169e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v4,128,v4:warp_per_row:scalar:items4:t128,check,reuse,1,18288,1234,-1,-1,0,,,5.06103432e-07,9.17353599e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v4,256,v4:warp_per_row:scalar:items4:t256,check,reuse,1,18288,1234,-1,-1,0,,,5.06103432e-07,9.17353599e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,17,127,float32,9.99999975e-06,v4,512,v4:warp_per_row:scalar:items4:t512,check,reuse,1,18288,1234,-1,-1,0,,,5.06103432e-07,9.17353599e-08,0,true
+ok     v0:thread_per_row:t128 R=5 H=255 max_abs=1.022e-06 rms=3.184e-07 fails=0
+ok     v0:thread_per_row:t256 R=5 H=255 max_abs=1.022e-06 rms=3.184e-07 fails=0
+ok     v0:thread_per_row:t512 R=5 H=255 max_abs=1.022e-06 rms=3.184e-07 fails=0
+ok     v1:block_smem:t128 R=5 H=255 max_abs=4.768e-07 rms=8.566e-08 fails=0
+ok     v1:block_smem:t256 R=5 H=255 max_abs=4.768e-07 rms=8.566e-08 fails=0
+ok     v1:block_smem:t512 R=5 H=255 max_abs=4.768e-07 rms=8.566e-08 fails=0
+ok     v2:block_warp:t128 R=5 H=255 max_abs=5.825e-07 rms=1.190e-07 fails=0
+ok     v2:block_warp:t256 R=5 H=255 max_abs=3.725e-07 rms=1.007e-07 fails=0
+ok     v2:block_warp:t512 R=5 H=255 max_abs=3.725e-07 rms=1.007e-07 fails=0
+ok     v3:block_regs:scalar:items2:t128 R=5 H=255 max_abs=5.825e-07 rms=1.190e-07 fails=0
+ok     v3:block_regs:scalar:items1:t256 R=5 H=255 max_abs=3.725e-07 rms=1.007e-07 fails=0
+ok     v3:block_regs:scalar:items1:t512 R=5 H=255 max_abs=3.725e-07 rms=1.007e-07 fails=0
+ok     v4:warp_per_row:scalar:items8:t128 R=5 H=255 max_abs=4.775e-07 rms=9.282e-08 fails=0
+ok     v4:warp_per_row:scalar:items8:t256 R=5 H=255 max_abs=4.775e-07 rms=9.282e-08 fails=0
+ok     v4:warp_per_row:scalar:items8:t512 R=5 H=255 max_abs=4.775e-07 rms=9.282e-08 fails=0
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v0,128,v0:thread_per_row:t128,check,reuse,1,12240,1234,-1,-1,0,,,1.02207514e-06,3.18429372e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v0,256,v0:thread_per_row:t256,check,reuse,1,12240,1234,-1,-1,0,,,1.02207514e-06,3.18429372e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v0,512,v0:thread_per_row:t512,check,reuse,1,12240,1234,-1,-1,0,,,1.02207514e-06,3.18429372e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v1,128,v1:block_smem:t128,check,reuse,1,12240,1234,-1,-1,0,,,4.76817839e-07,8.56602534e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v1,256,v1:block_smem:t256,check,reuse,1,12240,1234,-1,-1,0,,,4.76817839e-07,8.56602534e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v1,512,v1:block_smem:t512,check,reuse,1,12240,1234,-1,-1,0,,,4.76817839e-07,8.56602534e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v2,128,v2:block_warp:t128,check,reuse,1,12240,1234,-1,-1,0,,,5.82487971e-07,1.19032173e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v2,256,v2:block_warp:t256,check,reuse,1,12240,1234,-1,-1,0,,,3.72511384e-07,1.00658311e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v2,512,v2:block_warp:t512,check,reuse,1,12240,1234,-1,-1,0,,,3.72511384e-07,1.00658311e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v3,128,v3:block_regs:scalar:items2:t128,check,reuse,1,12240,1234,-1,-1,0,,,5.82487971e-07,1.19032173e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v3,256,v3:block_regs:scalar:items1:t256,check,reuse,1,12240,1234,-1,-1,0,,,3.72511384e-07,1.00658311e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v3,512,v3:block_regs:scalar:items1:t512,check,reuse,1,12240,1234,-1,-1,0,,,3.72511384e-07,1.00658311e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v4,128,v4:warp_per_row:scalar:items8:t128,check,reuse,1,12240,1234,-1,-1,0,,,4.77514432e-07,9.28155589e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v4,256,v4:warp_per_row:scalar:items8:t256,check,reuse,1,12240,1234,-1,-1,0,,,4.77514432e-07,9.28155589e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,255,float32,9.99999975e-06,v4,512,v4:warp_per_row:scalar:items8:t512,check,reuse,1,12240,1234,-1,-1,0,,,4.77514432e-07,9.28155589e-08,0,true
+ok     v0:thread_per_row:t128 R=5 H=769 max_abs=1.962e-06 rms=4.170e-07 fails=0
+ok     v0:thread_per_row:t256 R=5 H=769 max_abs=1.962e-06 rms=4.170e-07 fails=0
+ok     v0:thread_per_row:t512 R=5 H=769 max_abs=1.962e-06 rms=4.170e-07 fails=0
+ok     v1:block_smem:t128 R=5 H=769 max_abs=4.782e-07 rms=9.732e-08 fails=0
+ok     v1:block_smem:t256 R=5 H=769 max_abs=4.782e-07 rms=9.461e-08 fails=0
+ok     v1:block_smem:t512 R=5 H=769 max_abs=4.684e-07 rms=8.107e-08 fails=0
+ok     v2:block_warp:t128 R=5 H=769 max_abs=4.684e-07 rms=8.107e-08 fails=0
+ok     v2:block_warp:t256 R=5 H=769 max_abs=5.665e-07 rms=1.061e-07 fails=0
+ok     v2:block_warp:t512 R=5 H=769 max_abs=5.665e-07 rms=1.129e-07 fails=0
+ok     v3:block_regs:scalar:items8:t128 R=5 H=769 max_abs=4.684e-07 rms=8.107e-08 fails=0
+ok     v3:block_regs:scalar:items4:t256 R=5 H=769 max_abs=5.665e-07 rms=1.061e-07 fails=0
+ok     v3:block_regs:scalar:items2:t512 R=5 H=769 max_abs=5.665e-07 rms=1.129e-07 fails=0
+ok     v4:block_regs:scalar:items8:t128 R=5 H=769 max_abs=4.684e-07 rms=8.107e-08 fails=0
+ok     v4:block_regs:scalar:items4:t256 R=5 H=769 max_abs=5.665e-07 rms=1.061e-07 fails=0
+ok     v4:block_regs:scalar:items2:t512 R=5 H=769 max_abs=5.665e-07 rms=1.129e-07 fails=0
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v0,128,v0:thread_per_row:t128,check,reuse,1,36912,1234,-1,-1,0,,,1.96239072e-06,4.17047354e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v0,256,v0:thread_per_row:t256,check,reuse,1,36912,1234,-1,-1,0,,,1.96239072e-06,4.17047354e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v0,512,v0:thread_per_row:t512,check,reuse,1,36912,1234,-1,-1,0,,,1.96239072e-06,4.17047354e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v1,128,v1:block_smem:t128,check,reuse,1,36912,1234,-1,-1,0,,,4.78187387e-07,9.73232011e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v1,256,v1:block_smem:t256,check,reuse,1,36912,1234,-1,-1,0,,,4.78187387e-07,9.46069725e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v1,512,v1:block_smem:t512,check,reuse,1,36912,1234,-1,-1,0,,,4.68402266e-07,8.10673367e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v2,128,v2:block_warp:t128,check,reuse,1,36912,1234,-1,-1,0,,,4.68402266e-07,8.10673367e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v2,256,v2:block_warp:t256,check,reuse,1,36912,1234,-1,-1,0,,,5.66515704e-07,1.06055174e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v2,512,v2:block_warp:t512,check,reuse,1,36912,1234,-1,-1,0,,,5.66515704e-07,1.12855264e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v3,128,v3:block_regs:scalar:items8:t128,check,reuse,1,36912,1234,-1,-1,0,,,4.68402266e-07,8.10673367e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v3,256,v3:block_regs:scalar:items4:t256,check,reuse,1,36912,1234,-1,-1,0,,,5.66515704e-07,1.06055174e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v3,512,v3:block_regs:scalar:items2:t512,check,reuse,1,36912,1234,-1,-1,0,,,5.66515704e-07,1.12855264e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v4,128,v4:block_regs:scalar:items8:t128,check,reuse,1,36912,1234,-1,-1,0,,,4.68402266e-07,8.10673367e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v4,256,v4:block_regs:scalar:items4:t256,check,reuse,1,36912,1234,-1,-1,0,,,5.66515704e-07,1.06055174e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,5,769,float32,9.99999975e-06,v4,512,v4:block_regs:scalar:items2:t512,check,reuse,1,36912,1234,-1,-1,0,,,5.66515704e-07,1.12855264e-07,0,true
+ok     v0:thread_per_row:t128 R=3 H=1025 max_abs=1.319e-06 rms=3.515e-07 fails=0
+ok     v0:thread_per_row:t256 R=3 H=1025 max_abs=1.319e-06 rms=3.515e-07 fails=0
+ok     v0:thread_per_row:t512 R=3 H=1025 max_abs=1.319e-06 rms=3.515e-07 fails=0
+ok     v1:block_smem:t128 R=3 H=1025 max_abs=4.391e-07 rms=9.569e-08 fails=0
+ok     v1:block_smem:t256 R=3 H=1025 max_abs=3.760e-07 rms=7.772e-08 fails=0
+ok     v1:block_smem:t512 R=3 H=1025 max_abs=3.760e-07 rms=6.855e-08 fails=0
+ok     v2:block_warp:t128 R=3 H=1025 max_abs=3.760e-07 rms=7.772e-08 fails=0
+ok     v2:block_warp:t256 R=3 H=1025 max_abs=3.760e-07 rms=7.772e-08 fails=0
+ok     v2:block_warp:t512 R=3 H=1025 max_abs=3.760e-07 rms=7.772e-08 fails=0
+ok     v3:block_regs:scalar:items16:t128 R=3 H=1025 max_abs=3.760e-07 rms=7.772e-08 fails=0
+ok     v3:block_regs:scalar:items8:t256 R=3 H=1025 max_abs=3.760e-07 rms=7.772e-08 fails=0
+ok     v3:block_regs:scalar:items4:t512 R=3 H=1025 max_abs=3.760e-07 rms=7.772e-08 fails=0
+ok     v4:block_regs:scalar:items16:t128 R=3 H=1025 max_abs=3.760e-07 rms=7.772e-08 fails=0
+ok     v4:block_regs:scalar:items8:t256 R=3 H=1025 max_abs=3.760e-07 rms=7.772e-08 fails=0
+ok     v4:block_regs:scalar:items4:t512 R=3 H=1025 max_abs=3.760e-07 rms=7.772e-08 fails=0
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v0,128,v0:thread_per_row:t128,check,reuse,1,32800,1234,-1,-1,0,,,1.31921857e-06,3.51530499e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v0,256,v0:thread_per_row:t256,check,reuse,1,32800,1234,-1,-1,0,,,1.31921857e-06,3.51530499e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v0,512,v0:thread_per_row:t512,check,reuse,1,32800,1234,-1,-1,0,,,1.31921857e-06,3.51530499e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v1,128,v1:block_smem:t128,check,reuse,1,32800,1234,-1,-1,0,,,4.39069496e-07,9.56936572e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v1,256,v1:block_smem:t256,check,reuse,1,32800,1234,-1,-1,0,,,3.7604389e-07,7.77173332e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v1,512,v1:block_smem:t512,check,reuse,1,32800,1234,-1,-1,0,,,3.7604389e-07,6.85517097e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v2,128,v2:block_warp:t128,check,reuse,1,32800,1234,-1,-1,0,,,3.7604389e-07,7.77173332e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v2,256,v2:block_warp:t256,check,reuse,1,32800,1234,-1,-1,0,,,3.7604389e-07,7.77173332e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v2,512,v2:block_warp:t512,check,reuse,1,32800,1234,-1,-1,0,,,3.7604389e-07,7.77173332e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v3,128,v3:block_regs:scalar:items16:t128,check,reuse,1,32800,1234,-1,-1,0,,,3.7604389e-07,7.77173332e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v3,256,v3:block_regs:scalar:items8:t256,check,reuse,1,32800,1234,-1,-1,0,,,3.7604389e-07,7.77173332e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v3,512,v3:block_regs:scalar:items4:t512,check,reuse,1,32800,1234,-1,-1,0,,,3.7604389e-07,7.77173332e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v4,128,v4:block_regs:scalar:items16:t128,check,reuse,1,32800,1234,-1,-1,0,,,3.7604389e-07,7.77173332e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v4,256,v4:block_regs:scalar:items8:t256,check,reuse,1,32800,1234,-1,-1,0,,,3.7604389e-07,7.77173332e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,1025,float32,9.99999975e-06,v4,512,v4:block_regs:scalar:items4:t512,check,reuse,1,32800,1234,-1,-1,0,,,3.7604389e-07,7.77173332e-08,0,true
+ok     v0:thread_per_row:t128 R=3 H=4096 max_abs=3.390e-06 rms=8.740e-07 fails=0
+ok     v0:thread_per_row:t256 R=3 H=4096 max_abs=3.390e-06 rms=8.740e-07 fails=0
+ok     v0:thread_per_row:t512 R=3 H=4096 max_abs=3.390e-06 rms=8.740e-07 fails=0
+ok     v1:block_smem:t128 R=3 H=4096 max_abs=4.465e-07 rms=6.439e-08 fails=0
+ok     v1:block_smem:t256 R=3 H=4096 max_abs=4.465e-07 rms=6.439e-08 fails=0
+ok     v1:block_smem:t512 R=3 H=4096 max_abs=4.542e-07 rms=7.580e-08 fails=0
+ok     v2:block_warp:t128 R=3 H=4096 max_abs=4.542e-07 rms=7.790e-08 fails=0
+ok     v2:block_warp:t256 R=3 H=4096 max_abs=4.542e-07 rms=7.557e-08 fails=0
+ok     v2:block_warp:t512 R=3 H=4096 max_abs=4.465e-07 rms=6.412e-08 fails=0
+ok     v3:block_warp:t128 R=3 H=4096 max_abs=4.542e-07 rms=7.790e-08 fails=0
+ok     v3:block_regs:scalar:items16:t256 R=3 H=4096 max_abs=4.542e-07 rms=7.557e-08 fails=0
+ok     v3:block_regs:scalar:items8:t512 R=3 H=4096 max_abs=4.465e-07 rms=6.412e-08 fails=0
+ok     v4:block_warp:t128 R=3 H=4096 max_abs=4.542e-07 rms=7.790e-08 fails=0
+ok     v4:block_regs:scalar:items16:t256 R=3 H=4096 max_abs=4.542e-07 rms=7.557e-08 fails=0
+ok     v4:block_regs:scalar:items8:t512 R=3 H=4096 max_abs=4.465e-07 rms=6.412e-08 fails=0
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v0,128,v0:thread_per_row:t128,check,reuse,1,131072,1234,-1,-1,0,,,3.39017775e-06,8.74048597e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v0,256,v0:thread_per_row:t256,check,reuse,1,131072,1234,-1,-1,0,,,3.39017775e-06,8.74048597e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v0,512,v0:thread_per_row:t512,check,reuse,1,131072,1234,-1,-1,0,,,3.39017775e-06,8.74048597e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v1,128,v1:block_smem:t128,check,reuse,1,131072,1234,-1,-1,0,,,4.46505089e-07,6.43874383e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v1,256,v1:block_smem:t256,check,reuse,1,131072,1234,-1,-1,0,,,4.46505089e-07,6.43874383e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v1,512,v1:block_smem:t512,check,reuse,1,131072,1234,-1,-1,0,,,4.54161218e-07,7.58010355e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v2,128,v2:block_warp:t128,check,reuse,1,131072,1234,-1,-1,0,,,4.54161218e-07,7.79038304e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v2,256,v2:block_warp:t256,check,reuse,1,131072,1234,-1,-1,0,,,4.54161218e-07,7.55699299e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v2,512,v2:block_warp:t512,check,reuse,1,131072,1234,-1,-1,0,,,4.46505089e-07,6.41152051e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v3,128,v3:block_warp:t128,check,reuse,1,131072,1234,-1,-1,0,,,4.54161218e-07,7.79038304e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v3,256,v3:block_regs:scalar:items16:t256,check,reuse,1,131072,1234,-1,-1,0,,,4.54161218e-07,7.55699299e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v3,512,v3:block_regs:scalar:items8:t512,check,reuse,1,131072,1234,-1,-1,0,,,4.46505089e-07,6.41152051e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v4,128,v4:block_warp:t128,check,reuse,1,131072,1234,-1,-1,0,,,4.54161218e-07,7.79038304e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v4,256,v4:block_regs:scalar:items16:t256,check,reuse,1,131072,1234,-1,-1,0,,,4.54161218e-07,7.55699299e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4096,float32,9.99999975e-06,v4,512,v4:block_regs:scalar:items8:t512,check,reuse,1,131072,1234,-1,-1,0,,,4.46505089e-07,6.41152051e-08,0,true
+ok     v0:thread_per_row:t128 R=3 H=4097 max_abs=1.300e-06 rms=2.499e-07 fails=0
+ok     v0:thread_per_row:t256 R=3 H=4097 max_abs=1.300e-06 rms=2.499e-07 fails=0
+ok     v0:thread_per_row:t512 R=3 H=4097 max_abs=1.300e-06 rms=2.499e-07 fails=0
+ok     v1:block_smem:t128 R=3 H=4097 max_abs=5.291e-07 rms=7.628e-08 fails=0
+ok     v1:block_smem:t256 R=3 H=4097 max_abs=5.291e-07 rms=7.666e-08 fails=0
+ok     v1:block_smem:t512 R=3 H=4097 max_abs=5.291e-07 rms=7.666e-08 fails=0
+ok     v2:block_warp:t128 R=3 H=4097 max_abs=5.291e-07 rms=8.809e-08 fails=0
+ok     v2:block_warp:t256 R=3 H=4097 max_abs=5.291e-07 rms=7.666e-08 fails=0
+ok     v2:block_warp:t512 R=3 H=4097 max_abs=5.291e-07 rms=7.666e-08 fails=0
+ok     v3:block_warp:t128 R=3 H=4097 max_abs=5.291e-07 rms=8.809e-08 fails=0
+ok     v3:block_warp:t256 R=3 H=4097 max_abs=5.291e-07 rms=7.666e-08 fails=0
+ok     v3:block_regs:scalar:items16:t512 R=3 H=4097 max_abs=5.291e-07 rms=7.666e-08 fails=0
+ok     v4:block_warp:t128 R=3 H=4097 max_abs=5.291e-07 rms=8.809e-08 fails=0
+ok     v4:block_warp:t256 R=3 H=4097 max_abs=5.291e-07 rms=7.666e-08 fails=0
+ok     v4:block_regs:scalar:items16:t512 R=3 H=4097 max_abs=5.291e-07 rms=7.666e-08 fails=0
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v0,128,v0:thread_per_row:t128,check,reuse,1,131104,1234,-1,-1,0,,,1.299975e-06,2.49908751e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v0,256,v0:thread_per_row:t256,check,reuse,1,131104,1234,-1,-1,0,,,1.299975e-06,2.49908751e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v0,512,v0:thread_per_row:t512,check,reuse,1,131104,1234,-1,-1,0,,,1.299975e-06,2.49908751e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v1,128,v1:block_smem:t128,check,reuse,1,131104,1234,-1,-1,0,,,5.29091717e-07,7.62812883e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v1,256,v1:block_smem:t256,check,reuse,1,131104,1234,-1,-1,0,,,5.29091717e-07,7.66633282e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v1,512,v1:block_smem:t512,check,reuse,1,131104,1234,-1,-1,0,,,5.29091717e-07,7.66633282e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v2,128,v2:block_warp:t128,check,reuse,1,131104,1234,-1,-1,0,,,5.29091717e-07,8.80914738e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v2,256,v2:block_warp:t256,check,reuse,1,131104,1234,-1,-1,0,,,5.29091717e-07,7.66633282e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v2,512,v2:block_warp:t512,check,reuse,1,131104,1234,-1,-1,0,,,5.29091717e-07,7.66633282e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v3,128,v3:block_warp:t128,check,reuse,1,131104,1234,-1,-1,0,,,5.29091717e-07,8.80914738e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v3,256,v3:block_warp:t256,check,reuse,1,131104,1234,-1,-1,0,,,5.29091717e-07,7.66633282e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v3,512,v3:block_regs:scalar:items16:t512,check,reuse,1,131104,1234,-1,-1,0,,,5.29091717e-07,7.66633282e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v4,128,v4:block_warp:t128,check,reuse,1,131104,1234,-1,-1,0,,,5.29091717e-07,8.80914738e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v4,256,v4:block_warp:t256,check,reuse,1,131104,1234,-1,-1,0,,,5.29091717e-07,7.66633282e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,3,4097,float32,9.99999975e-06,v4,512,v4:block_regs:scalar:items16:t512,check,reuse,1,131104,1234,-1,-1,0,,,5.29091717e-07,7.66633282e-08,0,true
+ok     v0:thread_per_row:t128 R=1 H=4096 max_abs=1.040e-06 rms=2.508e-07 fails=0
+ok     v0:thread_per_row:t256 R=1 H=4096 max_abs=1.040e-06 rms=2.508e-07 fails=0
+ok     v0:thread_per_row:t512 R=1 H=4096 max_abs=1.040e-06 rms=2.508e-07 fails=0
+ok     v1:block_smem:t128 R=1 H=4096 max_abs=5.632e-07 rms=8.161e-08 fails=0
+ok     v1:block_smem:t256 R=1 H=4096 max_abs=5.632e-07 rms=4.396e-08 fails=0
+ok     v1:block_smem:t512 R=1 H=4096 max_abs=5.632e-07 rms=4.396e-08 fails=0
+ok     v2:block_warp:t128 R=1 H=4096 max_abs=5.632e-07 rms=8.251e-08 fails=0
+ok     v2:block_warp:t256 R=1 H=4096 max_abs=5.632e-07 rms=8.251e-08 fails=0
+ok     v2:block_warp:t512 R=1 H=4096 max_abs=5.632e-07 rms=8.251e-08 fails=0
+ok     v3:block_warp:t128 R=1 H=4096 max_abs=5.632e-07 rms=8.251e-08 fails=0
+ok     v3:block_regs:scalar:items16:t256 R=1 H=4096 max_abs=5.632e-07 rms=8.251e-08 fails=0
+ok     v3:block_regs:scalar:items8:t512 R=1 H=4096 max_abs=5.632e-07 rms=8.251e-08 fails=0
+ok     v4:block_warp:t128 R=1 H=4096 max_abs=5.632e-07 rms=8.251e-08 fails=0
+ok     v4:block_regs:scalar:items16:t256 R=1 H=4096 max_abs=5.632e-07 rms=8.251e-08 fails=0
+ok     v4:block_regs:scalar:items8:t512 R=1 H=4096 max_abs=5.632e-07 rms=8.251e-08 fails=0
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v0,128,v0:thread_per_row:t128,check,reuse,1,65536,1234,-1,-1,0,,,1.0400659e-06,2.50834568e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v0,256,v0:thread_per_row:t256,check,reuse,1,65536,1234,-1,-1,0,,,1.0400659e-06,2.50834568e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v0,512,v0:thread_per_row:t512,check,reuse,1,65536,1234,-1,-1,0,,,1.0400659e-06,2.50834568e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v1,128,v1:block_smem:t128,check,reuse,1,65536,1234,-1,-1,0,,,5.63228739e-07,8.16134786e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v1,256,v1:block_smem:t256,check,reuse,1,65536,1234,-1,-1,0,,,5.63228739e-07,4.39603661e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v1,512,v1:block_smem:t512,check,reuse,1,65536,1234,-1,-1,0,,,5.63228739e-07,4.39603661e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v2,128,v2:block_warp:t128,check,reuse,1,65536,1234,-1,-1,0,,,5.63228739e-07,8.25075749e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v2,256,v2:block_warp:t256,check,reuse,1,65536,1234,-1,-1,0,,,5.63228739e-07,8.25075749e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v2,512,v2:block_warp:t512,check,reuse,1,65536,1234,-1,-1,0,,,5.63228739e-07,8.25075749e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v3,128,v3:block_warp:t128,check,reuse,1,65536,1234,-1,-1,0,,,5.63228739e-07,8.25075749e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v3,256,v3:block_regs:scalar:items16:t256,check,reuse,1,65536,1234,-1,-1,0,,,5.63228739e-07,8.25075749e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v3,512,v3:block_regs:scalar:items8:t512,check,reuse,1,65536,1234,-1,-1,0,,,5.63228739e-07,8.25075749e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v4,128,v4:block_warp:t128,check,reuse,1,65536,1234,-1,-1,0,,,5.63228739e-07,8.25075749e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v4,256,v4:block_regs:scalar:items16:t256,check,reuse,1,65536,1234,-1,-1,0,,,5.63228739e-07,8.25075749e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,1,4096,float32,9.99999975e-06,v4,512,v4:block_regs:scalar:items8:t512,check,reuse,1,65536,1234,-1,-1,0,,,5.63228739e-07,8.25075749e-08,0,true
+ok     v0:thread_per_row:t128 R=33 H=1024 max_abs=1.976e-06 rms=3.574e-07 fails=0
+ok     v0:thread_per_row:t256 R=33 H=1024 max_abs=1.976e-06 rms=3.574e-07 fails=0
+ok     v0:thread_per_row:t512 R=33 H=1024 max_abs=1.976e-06 rms=3.574e-07 fails=0
+ok     v1:block_smem:t128 R=33 H=1024 max_abs=6.686e-07 rms=7.458e-08 fails=0
+ok     v1:block_smem:t256 R=33 H=1024 max_abs=6.049e-07 rms=8.059e-08 fails=0
+ok     v1:block_smem:t512 R=33 H=1024 max_abs=6.049e-07 rms=8.117e-08 fails=0
+ok     v2:block_warp:t128 R=33 H=1024 max_abs=6.686e-07 rms=7.871e-08 fails=0
+ok     v2:block_warp:t256 R=33 H=1024 max_abs=7.772e-07 rms=8.096e-08 fails=0
+ok     v2:block_warp:t512 R=33 H=1024 max_abs=7.772e-07 rms=8.069e-08 fails=0
+ok     v3:block_regs:scalar:items8:t128 R=33 H=1024 max_abs=6.686e-07 rms=7.871e-08 fails=0
+ok     v3:block_regs:scalar:items4:t256 R=33 H=1024 max_abs=7.772e-07 rms=8.096e-08 fails=0
+ok     v3:block_regs:scalar:items2:t512 R=33 H=1024 max_abs=7.772e-07 rms=8.069e-08 fails=0
+ok     v4:block_regs:scalar:items8:t128 R=33 H=1024 max_abs=6.686e-07 rms=7.871e-08 fails=0
+ok     v4:block_regs:scalar:items4:t256 R=33 H=1024 max_abs=7.772e-07 rms=8.096e-08 fails=0
+ok     v4:block_regs:scalar:items2:t512 R=33 H=1024 max_abs=7.772e-07 rms=8.069e-08 fails=0
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v0,128,v0:thread_per_row:t128,check,reuse,1,278528,1234,-1,-1,0,,,1.97610907e-06,3.57424081e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v0,256,v0:thread_per_row:t256,check,reuse,1,278528,1234,-1,-1,0,,,1.97610907e-06,3.57424081e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v0,512,v0:thread_per_row:t512,check,reuse,1,278528,1234,-1,-1,0,,,1.97610907e-06,3.57424081e-07,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v1,128,v1:block_smem:t128,check,reuse,1,278528,1234,-1,-1,0,,,6.68569082e-07,7.45800349e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v1,256,v1:block_smem:t256,check,reuse,1,278528,1234,-1,-1,0,,,6.04895862e-07,8.05913571e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v1,512,v1:block_smem:t512,check,reuse,1,278528,1234,-1,-1,0,,,6.04895862e-07,8.1172895e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v2,128,v2:block_warp:t128,check,reuse,1,278528,1234,-1,-1,0,,,6.68569082e-07,7.87074828e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v2,256,v2:block_warp:t256,check,reuse,1,278528,1234,-1,-1,0,,,7.77240139e-07,8.0962437e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v2,512,v2:block_warp:t512,check,reuse,1,278528,1234,-1,-1,0,,,7.77240139e-07,8.06882652e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v3,128,v3:block_regs:scalar:items8:t128,check,reuse,1,278528,1234,-1,-1,0,,,6.68569082e-07,7.87074828e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v3,256,v3:block_regs:scalar:items4:t256,check,reuse,1,278528,1234,-1,-1,0,,,7.77240139e-07,8.0962437e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v3,512,v3:block_regs:scalar:items2:t512,check,reuse,1,278528,1234,-1,-1,0,,,7.77240139e-07,8.06882652e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v4,128,v4:block_regs:scalar:items8:t128,check,reuse,1,278528,1234,-1,-1,0,,,6.68569082e-07,7.87074828e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v4,256,v4:block_regs:scalar:items4:t256,check,reuse,1,278528,1234,-1,-1,0,,,7.77240139e-07,8.0962437e-08,0,true
+e064bfedfece,4614683,NVIDIA A100-SXM4-80GB|cc8.0|sm108|mem85125496832|mig=Disabled,n/a,runtime12080,615.71.09,33,1024,float32,9.99999975e-06,v4,512,v4:block_regs:scalar:items2:t512,check,reuse,1,278528,1234,-1,-1,0,,,7.77240139e-07,8.06882652e-08,0,true
+========= ERROR SUMMARY: 0 errors

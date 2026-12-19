@@ -1,0 +1,10 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ImportError: /home/tuttare/.conda/envs/gpulab/lib/python3.12/lib-dynload/_posixsubprocess.cpython-312-x86_64-linux-gnu.so: undefined symbol: _Py_write_noraise
+==PROF== Connected to process 3184363 (/home/tuttare/.conda/envs/gpulab/bin/python3.12)
+profiling v3:block_regs:vec4:items1:t256 rows=4096 hidden=1024 warmup=100 steps=1
+
+==ERROR== An error was reported by the driver:
+==ERROR== Profiling failed because a driver resource was unavailable. Ensure that no other tool (like DCGM) is concurrently collecting profiling data. See https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#faq for more details.
+==ERROR== Failed to profile "ln_v3_block_regs" in process 3184363
+==PROF== Trying to shutdown target application
+==ERROR== The application returned an error code (9).

@@ -1,0 +1,6 @@
+profiling v1:block_smem:t256 rows=4096 hidden=1024 warmup=100 steps=10
+Collecting data...
+Generating '/tmp/nsys-report-c1d6.qdstrm'
+[1/1] [0%                          ] many_row_v1_systems.nsys-rep[1/1] [0%                          ] many_row_v1_systems.nsys-rep[1/1] [=======37%                  ] many_row_v1_systems.nsys-rep[1/1] [===============66%          ] many_row_v1_systems.nsys-rep[1/1] [================71%         ] many_row_v1_systems.nsys-rep[1/1] [====================84%     ] many_row_v1_systems.nsys-rep[1/1] [========================97% ] many_row_v1_systems.nsys-rep[1/1] [========================98% ] many_row_v1_systems.nsys-rep[1/1] [========================100%] many_row_v1_systems.nsys-rep[1/1] [========================100%] many_row_v1_systems.nsys-rep
+Generated:
+    /home/tuttare/LayerNorm_Optimization/results/profiles/4614683/many_row_v1_systems.nsys-rep

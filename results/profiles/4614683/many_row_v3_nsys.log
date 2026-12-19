@@ -1,0 +1,6 @@
+profiling v3:block_regs:vec4:items1:t256 rows=4096 hidden=1024 warmup=100 steps=10
+Collecting data...
+Generating '/tmp/nsys-report-ae85.qdstrm'
+[1/1] [0%                          ] many_row_v3_systems.nsys-rep[1/1] [0%                          ] many_row_v3_systems.nsys-rep[1/1] [=====29%                    ] many_row_v3_systems.nsys-rep[1/1] [=============59%            ] many_row_v3_systems.nsys-rep[1/1] [==============63%           ] many_row_v3_systems.nsys-rep[1/1] [===================79%      ] many_row_v3_systems.nsys-rep[1/1] [=======================96%  ] many_row_v3_systems.nsys-rep[1/1] [========================97% ] many_row_v3_systems.nsys-rep[1/1] [========================98% ] many_row_v3_systems.nsys-rep[1/1] [========================100%] many_row_v3_systems.nsys-rep[1/1] [========================100%] many_row_v3_systems.nsys-rep
+Generated:
+    /home/tuttare/LayerNorm_Optimization/results/profiles/4614683/many_row_v3_systems.nsys-rep

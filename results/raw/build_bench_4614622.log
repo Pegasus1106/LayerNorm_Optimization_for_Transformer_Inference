@@ -1,0 +1,1 @@
+nvcc -O3 -lineinfo -std=c++17 -gencode arch=compute_80,code=sm_80 -Icsrc bench/bench_kernel.cu csrc/layernorm_v0.cu csrc/layernorm_v1.cu csrc/layernorm_v2.cu csrc/layernorm_v3.cu csrc/layernorm_v4.cu csrc/dispatch.cpp csrc/reference.cpp -o build/bench_kernel

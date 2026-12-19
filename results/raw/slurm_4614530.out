@@ -1,0 +1,1 @@
+missing /var/spool/slurmd/scripts/asu_config.sh; copy scripts/asu_config.example.sh and fill in your lab settings

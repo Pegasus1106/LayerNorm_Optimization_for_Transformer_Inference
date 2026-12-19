@@ -1,0 +1,15 @@
+NVIDIA (R) Compute Sanitizer
+Copyright (c) 2020-2025 NVIDIA Corporation
+Version 2025.1.0.0 (build 35583870) (public-release)
+harness_memcheck_aligned exit=0
+harness_memcheck_misaligned exit=0
+harness_racecheck_aligned exit=0
+harness_racecheck_misaligned exit=0
+harness_synccheck_aligned exit=0
+harness_synccheck_misaligned exit=0
+harness_initcheck_aligned exit=0
+harness_initcheck_misaligned exit=0
+torch_memcheck exit=0
+torch_racecheck exit=0
+torch_synccheck exit=0
+overall exit=0

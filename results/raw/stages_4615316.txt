@@ -1,0 +1,4 @@
+job=4615316 commit=e064bfedfece stages=bench_kernel bench_operator summarize
+2026-12-18T23:46:39-07:00 stage=bench_kernel exit=3
+2026-12-18T23:48:17-07:00 stage=bench_operator exit=0
+2026-12-18T23:48:18-07:00 stage=summarize exit=0

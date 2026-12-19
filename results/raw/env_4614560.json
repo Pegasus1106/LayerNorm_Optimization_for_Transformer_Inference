@@ -1,0 +1,34 @@
+{
+  "job_id": "4614560",
+  "tools": {
+    "nvcc": "/packages/apps/spack/21/opt/spack/linux-rocky8-zen3/gcc-12.1.0/cuda-12.8.1-mapuu65qpk7wcvtfo5xu2nhhu6n7pyfp/bin/nvcc",
+    "nsys": "/packages/apps/spack/21/opt/spack/linux-rocky8-zen3/gcc-12.1.0/cuda-12.8.1-mapuu65qpk7wcvtfo5xu2nhhu6n7pyfp/bin/nsys",
+    "ncu": "/packages/apps/spack/21/opt/spack/linux-rocky8-zen3/gcc-12.1.0/cuda-12.8.1-mapuu65qpk7wcvtfo5xu2nhhu6n7pyfp/bin/ncu",
+    "compute-sanitizer": "/packages/apps/spack/21/opt/spack/linux-rocky8-zen3/gcc-12.1.0/cuda-12.8.1-mapuu65qpk7wcvtfo5xu2nhhu6n7pyfp/bin/compute-sanitizer"
+  },
+  "slurm": {
+    "SLURM_JOB_ID": "4614560",
+    "SLURM_JOB_PARTITION": "public",
+    "SLURM_JOB_ACCOUNT": "class_cse543spring2026",
+    "SLURM_JOB_QOS": "class",
+    "SLURM_JOB_GPUS": "0",
+    "SLURM_GPUS_ON_NODE": "1",
+    "SLURM_JOB_NODELIST": "sg038",
+    "SLURM_CPUS_ON_NODE": "8",
+    "SLURM_MEM_PER_NODE": "32768",
+    "CUDA_VISIBLE_DEVICES": "0",
+    "SLURM_TRES_PER_JOB": null
+  },
+  "torch_version": "2.11.0+cu128",
+  "torch_cuda_build": "12.8",
+  "cuda_available": true,
+  "device": "NVIDIA A100-SXM4-80GB",
+  "compute_capability": [
+    8,
+    0
+  ],
+  "total_memory_bytes": 85125496832,
+  "sm_count": 108,
+  "l2_cache_bytes": 41943040,
+  "torch_gpu_op_ok": true
+}

@@ -1,0 +1,6 @@
+profiling v3:block_regs:vec4:items4:t256 rows=1024 hidden=4096 warmup=100 steps=10
+Collecting data...
+Generating '/tmp/nsys-report-eec6.qdstrm'
+[1/1] [0%                          ] large_h_v3_systems.nsys-rep[1/1] [0%                          ] large_h_v3_systems.nsys-rep[1/1] [======33%                   ] large_h_v3_systems.nsys-rep[1/1] [==============63%           ] large_h_v3_systems.nsys-rep[1/1] [===================80%      ] large_h_v3_systems.nsys-rep[1/1] [=======================96%  ] large_h_v3_systems.nsys-rep[1/1] [========================97% ] large_h_v3_systems.nsys-rep[1/1] [========================98% ] large_h_v3_systems.nsys-rep[1/1] [========================100%] large_h_v3_systems.nsys-rep[1/1] [========================100%] large_h_v3_systems.nsys-rep
+Generated:
+    /home/tuttare/LayerNorm_Optimization/results/profiles/4614683/large_h_v3_systems.nsys-rep

@@ -1,0 +1,6 @@
+profiling v4:warp_per_row:vec4:items8:t256 rows=4096 hidden=1024 warmup=100 steps=10
+Collecting data...
+Generating '/tmp/nsys-report-6919.qdstrm'
+[1/1] [0%                          ] many_row_v4_systems.nsys-rep[1/1] [0%                          ] many_row_v4_systems.nsys-rep[1/1] [======34%                   ] many_row_v4_systems.nsys-rep[1/1] [==============64%           ] many_row_v4_systems.nsys-rep[1/1] [===================80%      ] many_row_v4_systems.nsys-rep[1/1] [=======================96%  ] many_row_v4_systems.nsys-rep[1/1] [========================97% ] many_row_v4_systems.nsys-rep[1/1] [========================98% ] many_row_v4_systems.nsys-rep[1/1] [========================100%] many_row_v4_systems.nsys-rep[1/1] [========================100%] many_row_v4_systems.nsys-rep
+Generated:
+    /home/tuttare/LayerNorm_Optimization/results/profiles/4614683/many_row_v4_systems.nsys-rep
